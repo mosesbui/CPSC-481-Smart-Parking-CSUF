@@ -79,14 +79,28 @@ def benchmark(repetitions=101):
 def scenario_summary():
     with RESULTS_PATH.open(newline='', encoding='utf-8') as source:
         rows = list(csv.DictReader(source))
-    return [
-        {'scenario': scenario,
-         **{name: median(float(row['median_us']) for row in rows
-                         if row['scenario'] == scenario and row['algorithm'] == name)
-            for name in ALGORITHMS}}
-        for scenario in SCENARIOS
-    ]
+        
+    def med(scenario, name, column):
+        values = [float(row[column]) for row in rows if row['scenario'] == scenario and row['algorithm'] == name and row[column] != '']
+        return median(values)
+    summary = []
+    for scenario in SCENARIOS:
+        entry = {'scenario': scenario, 'searches': med(scenario, 'astar', 'searches')}
+        for name in ALGORITHMS:
+            entry[name] = med(scenario, name, 'median_us')
+            entry[f'{name}_per_search'] = med(scenario, name, 'us_per_search')
+            entry[f'{name}_expanded_per_search'] = med(scenario, name, 'expanded_per_search')
+        summary.append(entry)
+    return summary 
 
+def setup_time(conditions, weights, repetitions):
+    adjacency(conditions, weights)
+    samples = []
+    for _ in range(repetitions):
+        started = perf_counter_ns()
+        adjacency(conditions, weights)
+        samples.append(perf_counter_ns() - started)
+    return median(samples) / 1000
 
 if __name__ == '__main__':
     benchmark()
