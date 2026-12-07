@@ -12,9 +12,11 @@ def uniform_cost(graph, start, goal, trace=True):
     return search(graph, start, goal, lambda node: 0.0, trace)
 
 
-def astar(graph, start, goal, mode, weight, trace=True):
+def astar(graph, start, goal, mode, weight, trace=True, *, locations=None, max_speed=None):
+    locations = LOCATIONS if locations is None else locations
+    max_speed = MAX_SPEED[mode] if max_speed is None else max_speed
     def heuristic(node):
-        return weight * dist(LOCATIONS[node], LOCATIONS[goal]) / (MAX_SPEED[mode] * 60)
+        return weight * dist(locations[node], locations[goal]) / (max_speed * 60)
 
     return search(graph, start, goal, heuristic, trace)
 

@@ -85,11 +85,9 @@ def scenario_summary():
         return median(values)
     summary = []
     for scenario in SCENARIOS:
-        entry = {'scenario': scenario, 'searches': med(scenario, 'astar', 'searches')}
+        entry = {'scenario': scenario}
         for name in ALGORITHMS:
             entry[name] = med(scenario, name, 'median_us')
-            entry[f'{name}_per_search'] = med(scenario, name, 'us_per_search')
-            entry[f'{name}_expanded_per_search'] = med(scenario, name, 'expanded_per_search')
         summary.append(entry)
     return summary 
 
