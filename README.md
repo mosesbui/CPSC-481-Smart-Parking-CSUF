@@ -9,7 +9,7 @@ Choose your campus entrance and destination building. The app evaluates four gar
 Use Python 3.10 or newer. Unzip the archive and open a terminal in the folder containing `app.py`.
 
 ```sh
-pip install -r requirements.txt
+python -m pip install -r requirements.txt
 python app.py
 ```
 
@@ -67,6 +67,27 @@ The current-route timing chart uses 31 runs per leg with history recording disab
 
 Automated tests cover optimal costs, heuristic consistency, route validity, event handling, preference changes, no-parking conditions, the Flask API, and the CSV. The interactive demo was tested in Chromium on Linux. Campus routes were checked against map data and modeled connectivity. Travel times and access rules were not field-tested.
 
+## A* vs. UCS scaling experiment
+
+Run the scaling benchmark from the folder containing `scaling.py`.
+
+```sh
+python scaling.py
+```
+
+The full run generates synthetic road-like graphs with 14, 25, 50, 200, 800, 3,000, and 8,000 nodes. It runs A* and UCS on the same start and goal pairs, records their route costs, node expansions, and median runtimes, and writes `results_scaling.csv`. The terminal summary separates random pairs from corner-to-corner pairs. This experiment times individual route searches. The campus benchmark in `benchmark.py` times full parking recommendations across multiple garages.
+
+For a shorter run, use `python scaling.py --quick`. Quick and full runs write to the same CSV, so rerun the full benchmark after using quick mode if you need the complete results.
+
+### Generate the scaling chart
+
+```sh
+python -m pip install matplotlib
+python scaling.py --plot
+```
+
+Matplotlib is an optional dependency imported when `--plot` is used. The option runs the benchmark and saves `scaling.png` alongside the CSV. The PNG plots nodes expanded and median runtime for random start and goal pairs on logarithmic axes. Open it in any image viewer.
+
 ## Source files
 
 | File | Purpose |
@@ -75,7 +96,9 @@ Automated tests cover optimal costs, heuristic consistency, route validity, even
 | `campus.py` | Geographic nodes, road and walking geometry, weighted adjacency |
 | `algorithms.py` | Heap-based A*, UCS, and search trace |
 | `simulation.py` | Occupancy profiles, campus events, and garage ranking |
-| `benchmark.py` | Repeatable benchmark and CSV export |
+| `benchmark.py` | Campus recommendation benchmark and CSV export |
+| `scaling.py` | Synthetic graph benchmark and optional PNG chart |
+| `results_scaling.csv`, `scaling.png` | Generated scaling measurements and chart |
 | `templates/index.html`, `static/style.css`, `static/script.js` | Single-page interface |
 | `tests/`, `results.csv` | Automated checks and measured results |
 
@@ -84,4 +107,4 @@ Automated tests cover optimal costs, heuristic consistency, route validity, even
 - Campus locations and road names were checked against the [official CSUF parking map](https://parking.fullerton.edu/_resources/pdfs/campus-parking-map.pdf) and [CSUF campus map](https://www.fullerton.edu/campusmap/).
 - The geographic overlay and route coordinates reuse [OpenStreetMap contributors’ data](https://www.openstreetmap.org/copyright) from the previous project archive. The adapted campus geometry in `campus.py` and the bundled `static/basemap.geojson` are distributed under the [Open Database License](https://opendatacommons.org/licenses/odbl/1-0/). Extract bounds are west −117.892, south 33.8765, east −117.879, north 33.891.
 - Leaflet 1.9.4 and Chart.js 4.5.1 are included under their respective licenses in `static/vendor/`.
-- This project was developed with ChatGPT assistance.
+- ChatGPT was used to improve code readability and project organization, refine the interface styling, and assist with map configuration.
