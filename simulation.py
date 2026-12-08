@@ -83,9 +83,11 @@ def recommend(entrance, destination, conditions, weights, algorithm):
             unavailable[garage] = 'No walking route'
             continue
         ratio = occupancy / 100
+        # Simulate longer searches near full occupancy and cap the wait at 20 minutes.
         parking = min(20, 0.5 + 1.5 * ratio / (1 - ratio))
+        estimated_minutes = drive['minutes'] + walk['minutes'] + parking
+        weighted_score = drive['cost'] + walk['cost'] + weights['park'] * parking
         options.append({'garage': garage, 'drive': drive, 'walk': walk, 'parking': parking,
-                        'minutes': drive['minutes'] + walk['minutes'] + parking,
-                        'score': drive['cost'] + walk['cost'] + weights['park'] * parking})
+                        'minutes': estimated_minutes, 'score': weighted_score})
     options.sort(key=lambda option: (round(option['score'], 10), option['garage']))
     return {'options': options[:3], 'unavailable': unavailable, 'expanded': expanded}

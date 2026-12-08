@@ -133,12 +133,12 @@ function renderRecommendations() {
       <div class="option-head"><b class="rank">${index + 1}</b>
       <div><strong>${nameOf(option.garage)}</strong><span class="option-state"><i class="dot ${state}"></i>
         ${statusText(state)} · ${result.conditions.occupancy[option.garage]}% occupied</span></div>
-      <strong class="score">${format(option.score, 1)}<small>score</small></strong></div>
+      <strong class="score">${format(option.score, 1)}<small>weighted trip score</small></strong></div>
       <dl class="metrics">
         <div><dt>Drive</dt><dd>${format(option.drive.minutes, 1)} min</dd></div>
         <div><dt>Walk</dt><dd>${format(option.walk.minutes, 1)} min</dd></div>
         <div><dt>Find a spot</dt><dd>${format(option.parking, 1)} min</dd></div>
-      </dl><p class="option-bottom"><strong>${format(option.minutes, 1)} min</strong> estimated total</p></li>`;
+      </dl><p class="option-bottom"><strong>${format(option.minutes, 1)} min</strong> estimated trip time</p></li>`;
   }).join("");
   for (const key of campus.garages) {
     byId(`occupancy-${key}`).value = result.conditions.occupancy[key];
@@ -310,11 +310,15 @@ function drawCharts() {
 
   chart("time", Object.values(labels), optionsByLeg(run => run.median_us));
   chart("nodes", Object.values(labels), optionsByLeg(run => run.expanded));
-  chart("cost", Object.values(labels), [{
-    label: "Weighted score", backgroundColor: palette, data: best ? algorithms.map(algorithm =>
-      result.comparison.drive[algorithm].cost + result.comparison.walk[algorithm].cost
-        + selectedTrip.weights.park * best.parking) : []
-  }]);
+  const tripScores = best ? algorithms.map(algorithm => {
+    const {drive, walk} = result.comparison;
+    return drive[algorithm].cost + walk[algorithm].cost
+      + selectedTrip.weights.park * best.parking;
+  }) : [];
+  byId("route-cost-summary").textContent = best
+    ? `Weighted trip score for ${shortName(best.garage)}. ${algorithms.map((algorithm, index) =>
+      `${labels[algorithm]} ${format(tripScores[index], 1)}`).join(" · ")}`
+    : "No trip score is available for these conditions.";
   chart("components", options.map(option => shortName(option.garage)), [
     {label: "Driving", backgroundColor: palette[0], data: options.map(option => option.drive.minutes)},
     {label: "Walking", backgroundColor: palette[1], data: options.map(option => option.walk.minutes)},
