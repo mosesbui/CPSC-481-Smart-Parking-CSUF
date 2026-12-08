@@ -15,6 +15,10 @@ python app.py
 
 With Flask running, open [http://127.0.0.1:5000](http://127.0.0.1:5000) in your browser. Flask renders the page from `templates/index.html` and serves the map assets from `static/`. You can optionally create a virtual environment first with `python -m venv .venv`. Run `source .venv/bin/activate` on macOS or Linux, or `.venv\Scripts\Activate.ps1` in Windows PowerShell. On macOS, use `python3` if your installation provides that command. The geographic basemap, Leaflet, and Chart.js are bundled. The browser needs no external connection after Python dependencies are installed.
 
+## Deploy online with Render
+
+Connect this GitHub repository to Render and deploy the `update/parking-2-layout` branch. The included `render.yaml` configures a free web service, installs dependencies, and starts Flask with Gunicorn. Render provides the public URL after deployment finishes. Free services may sleep while idle and take a short time to start when opened.
+
 ## Classroom demo
 
 1. Choose **State College Boulevard entrance**, **Titan Student Union**, and **Midday**. Leave all three weights at 1 and click **Find Parking**. State College ranks first.
