@@ -67,6 +67,32 @@ The current-route timing chart uses 31 runs per leg with history recording disab
 
 Automated tests cover optimal costs, heuristic consistency, route validity, event handling, preference changes, no-parking conditions, the Flask API, and the CSV. The interactive demo was tested in Chromium on Linux. Campus routes were checked against map data and modeled connectivity. Travel times and access rules were not field-tested.
 
+## Worked example and benchmark results
+
+Choose State College Boulevard entrance, Titan Student Union, and Midday. Set all weights to 1. Times below are estimates in minutes, rounded independently.
+
+| Conditions | Garage | Drive | Walk | Find a spot | Total |
+| --- | --- | ---: | ---: | ---: | ---: |
+| Normal | State College | 1.21 | 4.06 | 9.71 | 14.99 |
+| Normal | Eastside North | 3.34 | 10.51 | 3.17 | 17.02 |
+| Sudden Midday Rush | Eastside North | 5.01 | 10.51 | 4.36 | 19.88 |
+| Sudden Midday Rush | Eastside South | 4.76 | 11.13 | 5.82 | 21.71 |
+
+The rush fills State College and Nutwood. Eastside North has the lowest estimated total among the garages with space.
+
+In the saved campus benchmark, UCS and A* found the same optimal weighted score in all 60 matched trips. A* expanded fewer nodes in 58 of 60 trips, and UCS had the lower median end-to-end recommendation runtime in all 60. On the small campus graph, the heuristic can cost more to compute than the search work it saves.
+
+The separate scaling experiment uses synthetic road graphs. In one Mac run with 3,000 nodes and 25 random trips, A* achieved a median paired speedup of 3.83×. Run `python scaling.py` to reproduce the experiment and measure timings on your own machine.
+
+## Project contributions
+
+| Area | Work in this project |
+| --- | --- |
+| Campus graph | Model separate driving and walking connections using campus maps and geographic data. |
+| Search | Implement UCS, A*, heuristic scoring, and step-by-step search traces. |
+| Parking recommendation | Simulate occupancy and traffic and rank garages by weighted driving, walking, and parking time. |
+| Evaluation and interface | Compare matched searches and present routes and metrics using Leaflet and Chart.js. |
+
 ## Source files
 
 | File | Purpose |

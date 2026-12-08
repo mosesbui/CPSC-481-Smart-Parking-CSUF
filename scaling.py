@@ -42,7 +42,8 @@ def make_graph(n, seed):
         cx, cy = int(p[0] // cell), int(p[1] // cell)
         nearby = [j for dx in range(-2, 3) for dy in range(-2, 3)
                   for j in buckets.get((cx + dx, cy + dy), ()) if j != i]
-        for j in nearby and nsmallest(NEIGHBORS, nearby, key=lambda j: dist(p, points[j])):
+        nearest_nodes = nsmallest(NEIGHBORS, nearby, key=lambda j: dist(p, points[j]))
+        for j in nearest_nodes:
             minutes = dist(p, points[j]) / (SPEED * 60) * rng.uniform(1.0, 1.25)
             graph.setdefault(i, {})[j] = minutes
             graph.setdefault(j, {})[i] = minutes   # roads work both ways

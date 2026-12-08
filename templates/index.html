@@ -145,12 +145,12 @@
         <div><h1>Performance comparison</h1><p>Measurements from the current route and six benchmark scenarios.</p></div>
         <a class="secondary" href="/results.csv" download>Download CSV</a>
       </div>
+      <p id="route-cost-summary" aria-live="polite"></p>
       <div class="comparison chart-grid">
         {% for key, title, note in [
-          ('time', 'Execution time', 'Median of 31 runs per leg, in microseconds.'),
+          ('time', 'Search runtime (µs)', 'Median of 31 runs per leg, in microseconds.'),
           ('nodes', 'Nodes expanded', 'Valid priority queue removals, including the goal.'),
-          ('cost', 'Total optimal route cost', 'Weighted driving, walking and parking score.'),
-          ('components', 'Trip time breakdown', 'Estimated minutes for each ranked garage.'),
+          ('components', 'Estimated trip time (minutes)', 'Estimated minutes for each ranked garage.'),
           ('occupancy', 'Parking occupancy throughout the day', 'Simulated baseline for each garage.'),
           ('scenarios', 'Performance across scenarios', 'Median recommendation runtime across 10 trips per scenario, in microseconds.')
         ] %}
