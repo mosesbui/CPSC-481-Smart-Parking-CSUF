@@ -1,121 +1,121 @@
 scenario,period,entrance,destination,algorithm,repeats,median_us,nodes_expanded,best_garage,optimal_score
-Normal,midday,west,library,astar,101,47.708,31,east_n,13.961213626
-Normal,midday,west,library,ucs,101,40.208,34,east_n,13.961213626
-Normal,midday,west,mccarthy,astar,101,55.959,36,east_n,15.745124157
-Normal,midday,west,mccarthy,ucs,101,47.709,40,east_n,15.745124157
-Normal,midday,west,ecs,astar,101,55.792,37,east_n,10.166555795
-Normal,midday,west,ecs,ucs,101,47.833,45,east_n,10.166555795
-Normal,midday,west,tsu,astar,101,53.333,34,state,14.986978688
-Normal,midday,west,tsu,ucs,101,46.0,40,state,14.986978688
-Normal,midday,west,gordon,astar,101,52.667,36,east_s,13.48231995
-Normal,midday,west,gordon,ucs,101,46.208,42,east_s,13.48231995
-Normal,midday,south,library,astar,101,46.459,29,east_n,12.212666128
-Normal,midday,south,library,ucs,101,40.875,37,east_n,12.212666128
-Normal,midday,south,mccarthy,astar,101,54.625,34,east_n,13.996576659
-Normal,midday,south,mccarthy,ucs,101,48.25,43,east_n,13.996576659
-Normal,midday,south,ecs,astar,101,54.5,35,east_n,8.418008297
-Normal,midday,south,ecs,ucs,101,48.416,48,east_n,8.418008297
-Normal,midday,south,tsu,astar,101,51.917,32,east_n,15.270370999
-Normal,midday,south,tsu,ucs,101,46.416,43,east_n,15.270370999
-Normal,midday,south,gordon,astar,101,51.417,34,east_s,11.733772452
-Normal,midday,south,gordon,ucs,101,46.709,45,east_s,11.733772452
-Midday rush,midday,west,library,astar,101,30.25,20,east_n,16.822238234
-Midday rush,midday,west,library,ucs,101,26.417,21,east_n,16.822238234
-Midday rush,midday,west,mccarthy,astar,101,38.375,25,east_n,18.606148765
-Midday rush,midday,west,mccarthy,ucs,101,31.792,25,east_n,18.606148765
-Midday rush,midday,west,ecs,astar,101,34.375,22,east_n,13.027580403
-Midday rush,midday,west,ecs,ucs,101,29.458,24,east_n,13.027580403
-Midday rush,midday,west,tsu,astar,101,38.292,25,east_n,19.879943106
-Midday rush,midday,west,tsu,ucs,101,32.541,27,east_n,19.879943106
-Midday rush,midday,west,gordon,astar,101,34.417,23,east_s,17.198154658
-Midday rush,midday,west,gordon,ucs,101,29.209,24,east_s,17.198154658
-Midday rush,midday,south,library,astar,101,25.125,12,east_n,14.199416988
-Midday rush,midday,south,library,ucs,101,22.875,15,east_n,14.199416988
-Midday rush,midday,south,mccarthy,astar,101,33.292,17,east_n,15.983327518
-Midday rush,midday,south,mccarthy,ucs,101,28.334,19,east_n,15.983327518
-Midday rush,midday,south,ecs,astar,101,29.25,14,east_n,10.404759157
-Midday rush,midday,south,ecs,ucs,101,25.875,18,east_n,10.404759157
-Midday rush,midday,south,tsu,astar,101,33.125,17,east_n,17.257121859
-Midday rush,midday,south,tsu,ucs,101,28.916,21,east_n,17.257121859
-Midday rush,midday,south,gordon,astar,101,29.375,15,east_s,14.575333411
-Midday rush,midday,south,gordon,ucs,101,25.791,18,east_s,14.575333411
-Parking closure,midday,west,library,astar,101,39.083,26,east_n,13.961213626
-Parking closure,midday,west,library,ucs,101,33.833,29,east_n,13.961213626
-Parking closure,midday,west,mccarthy,astar,101,47.417,31,east_n,15.745124157
-Parking closure,midday,west,mccarthy,ucs,101,40.25,34,east_n,15.745124157
-Parking closure,midday,west,ecs,astar,101,45.333,30,east_n,10.166555795
-Parking closure,midday,west,ecs,ucs,101,38.75,35,east_n,10.166555795
-Parking closure,midday,west,tsu,astar,101,44.791,29,state,14.986978688
-Parking closure,midday,west,tsu,ucs,101,38.25,33,state,14.986978688
-Parking closure,midday,west,gordon,astar,101,43.834,30,east_s,13.48231995
-Parking closure,midday,west,gordon,ucs,101,38.125,34,east_s,13.48231995
-Parking closure,midday,south,library,astar,101,36.708,22,east_n,12.212666128
-Parking closure,midday,south,library,ucs,101,32.167,27,east_n,12.212666128
-Parking closure,midday,south,mccarthy,astar,101,44.792,27,east_n,13.996576659
-Parking closure,midday,south,mccarthy,ucs,101,38.541,32,east_n,13.996576659
-Parking closure,midday,south,ecs,astar,101,42.875,26,east_n,8.418008297
-Parking closure,midday,south,ecs,ucs,101,37.167,33,east_n,8.418008297
-Parking closure,midday,south,tsu,astar,101,42.083,25,east_n,15.270370999
-Parking closure,midday,south,tsu,ucs,101,36.292,31,east_n,15.270370999
-Parking closure,midday,south,gordon,astar,101,41.209,26,east_s,11.733772452
-Parking closure,midday,south,gordon,ucs,101,36.375,32,east_s,11.733772452
-Road closure,midday,west,library,astar,101,45.875,31,nutwood,15.660660452
-Road closure,midday,west,library,ucs,101,38.834,34,nutwood,15.660660452
-Road closure,midday,west,mccarthy,astar,101,54.0,36,nutwood,16.135481935
-Road closure,midday,west,mccarthy,ucs,101,46.375,40,nutwood,16.135481935
-Road closure,midday,west,ecs,astar,101,53.791,37,east_n,12.198262524
-Road closure,midday,west,ecs,ucs,101,46.291,45,east_n,12.198262524
-Road closure,midday,west,tsu,astar,101,51.417,34,state,14.986978688
-Road closure,midday,west,tsu,ucs,101,44.625,40,state,14.986978688
-Road closure,midday,west,gordon,astar,101,50.833,36,east_s,15.514026679
-Road closure,midday,west,gordon,ucs,101,44.667,42,east_s,15.514026679
-Road closure,midday,south,library,astar,101,48.166,35,nutwood,17.390270574
-Road closure,midday,south,library,ucs,101,40.292,37,nutwood,17.390270574
-Road closure,midday,south,mccarthy,astar,101,56.167,40,nutwood,17.865092056
-Road closure,midday,south,mccarthy,ucs,101,47.709,43,nutwood,17.865092056
-Road closure,midday,south,ecs,astar,101,56.208,41,east_n,13.927872646
-Road closure,midday,south,ecs,ucs,101,47.75,48,east_n,13.927872646
-Road closure,midday,south,tsu,astar,101,53.75,38,state,16.716588809
-Road closure,midday,south,tsu,ucs,101,45.708,43,state,16.716588809
-Road closure,midday,south,gordon,astar,101,53.334,40,east_s,17.243636801
-Road closure,midday,south,gordon,ucs,101,46.166,45,east_s,17.243636801
-Heavy traffic,midday,west,library,astar,101,48.417,32,east_n,13.961213626
-Heavy traffic,midday,west,library,ucs,101,40.958,35,east_n,13.961213626
-Heavy traffic,midday,west,mccarthy,astar,101,56.708,37,east_n,15.745124157
-Heavy traffic,midday,west,mccarthy,ucs,101,48.542,41,east_n,15.745124157
-Heavy traffic,midday,west,ecs,astar,101,56.416,38,east_n,10.166555795
-Heavy traffic,midday,west,ecs,ucs,101,48.416,46,east_n,10.166555795
-Heavy traffic,midday,west,tsu,astar,101,54.25,35,state,14.986978688
-Heavy traffic,midday,west,tsu,ucs,101,46.541,41,state,14.986978688
-Heavy traffic,midday,west,gordon,astar,101,53.375,37,east_s,13.48231995
-Heavy traffic,midday,west,gordon,ucs,101,46.916,43,east_s,13.48231995
-Heavy traffic,midday,south,library,astar,101,48.167,32,east_n,12.212666128
-Heavy traffic,midday,south,library,ucs,101,41.0,37,east_n,12.212666128
-Heavy traffic,midday,south,mccarthy,astar,101,56.125,37,east_n,13.996576659
-Heavy traffic,midday,south,mccarthy,ucs,101,48.291,43,east_n,13.996576659
-Heavy traffic,midday,south,ecs,astar,101,56.125,38,east_n,8.418008297
-Heavy traffic,midday,south,ecs,ucs,101,48.291,48,east_n,8.418008297
-Heavy traffic,midday,south,tsu,astar,101,53.375,35,east_n,15.270370999
-Heavy traffic,midday,south,tsu,ucs,101,46.209,43,east_n,15.270370999
-Heavy traffic,midday,south,gordon,astar,101,53.25,37,east_s,11.733772452
-Heavy traffic,midday,south,gordon,ucs,101,46.875,45,east_s,11.733772452
-Campus event,midday,west,library,astar,101,30.291,20,east_n,13.961213626
-Campus event,midday,west,library,ucs,101,26.459,21,east_n,13.961213626
-Campus event,midday,west,mccarthy,astar,101,38.542,25,east_n,15.745124157
-Campus event,midday,west,mccarthy,ucs,101,31.75,25,east_n,15.745124157
-Campus event,midday,west,ecs,astar,101,34.459,22,east_n,10.166555795
-Campus event,midday,west,ecs,ucs,101,29.5,24,east_n,10.166555795
-Campus event,midday,west,tsu,astar,101,38.5,25,east_n,17.018918497
-Campus event,midday,west,tsu,ucs,101,32.542,27,east_n,17.018918497
-Campus event,midday,west,gordon,astar,101,34.417,23,east_s,13.48231995
-Campus event,midday,west,gordon,ucs,101,29.292,24,east_s,13.48231995
-Campus event,midday,south,library,astar,101,25.083,12,east_n,12.212666128
-Campus event,midday,south,library,ucs,101,22.875,15,east_n,12.212666128
-Campus event,midday,south,mccarthy,astar,101,33.292,17,east_n,13.996576659
-Campus event,midday,south,mccarthy,ucs,101,28.375,19,east_n,13.996576659
-Campus event,midday,south,ecs,astar,101,29.25,14,east_n,8.418008297
-Campus event,midday,south,ecs,ucs,101,25.959,18,east_n,8.418008297
-Campus event,midday,south,tsu,astar,101,33.125,17,east_n,15.270370999
-Campus event,midday,south,tsu,ucs,101,28.875,21,east_n,15.270370999
-Campus event,midday,south,gordon,astar,101,29.25,15,east_s,11.733772452
-Campus event,midday,south,gordon,ucs,101,25.75,18,east_s,11.733772452
+Normal,midday,west,library,astar,101,50.583,31,east_n,13.961213626
+Normal,midday,west,library,ucs,101,43.334,34,east_n,13.961213626
+Normal,midday,west,mccarthy,astar,101,54.25,36,east_n,15.745124157
+Normal,midday,west,mccarthy,ucs,101,46.917,40,east_n,15.745124157
+Normal,midday,west,ecs,astar,101,52.084,37,east_n,10.166555795
+Normal,midday,west,ecs,ucs,101,45.0,45,east_n,10.166555795
+Normal,midday,west,tsu,astar,101,47.709,34,state,14.986978688
+Normal,midday,west,tsu,ucs,101,41.542,40,state,14.986978688
+Normal,midday,west,gordon,astar,101,45.958,36,east_s,13.48231995
+Normal,midday,west,gordon,ucs,101,40.584,42,east_s,13.48231995
+Normal,midday,south,library,astar,101,41.084,29,east_n,12.212666128
+Normal,midday,south,library,ucs,101,36.458,37,east_n,12.212666128
+Normal,midday,south,mccarthy,astar,101,47.875,34,east_n,13.996576659
+Normal,midday,south,mccarthy,ucs,101,42.459,43,east_n,13.996576659
+Normal,midday,south,ecs,astar,101,47.458,35,east_n,8.418008297
+Normal,midday,south,ecs,ucs,101,42.208,48,east_n,8.418008297
+Normal,midday,south,tsu,astar,101,45.334,32,east_n,15.270370999
+Normal,midday,south,tsu,ucs,101,40.542,43,east_n,15.270370999
+Normal,midday,south,gordon,astar,101,45.083,34,east_s,11.733772452
+Normal,midday,south,gordon,ucs,101,41.0,45,east_s,11.733772452
+Midday rush,midday,west,library,astar,101,26.791,20,east_n,16.822238234
+Midday rush,midday,west,library,ucs,101,23.625,21,east_n,16.822238234
+Midday rush,midday,west,mccarthy,astar,101,33.25,25,east_n,18.606148765
+Midday rush,midday,west,mccarthy,ucs,101,27.959,25,east_n,18.606148765
+Midday rush,midday,west,ecs,astar,101,30.166,22,east_n,13.027580403
+Midday rush,midday,west,ecs,ucs,101,26.084,24,east_n,13.027580403
+Midday rush,midday,west,tsu,astar,101,33.084,25,east_n,19.879943106
+Midday rush,midday,west,tsu,ucs,101,28.5,27,east_n,19.879943106
+Midday rush,midday,west,gordon,astar,101,30.167,23,east_s,17.198154658
+Midday rush,midday,west,gordon,ucs,101,26.0,24,east_s,17.198154658
+Midday rush,midday,south,library,astar,101,22.875,12,east_n,14.199416988
+Midday rush,midday,south,library,ucs,101,20.875,15,east_n,14.199416988
+Midday rush,midday,south,mccarthy,astar,101,29.416,17,east_n,15.983327518
+Midday rush,midday,south,mccarthy,ucs,101,25.291,19,east_n,15.983327518
+Midday rush,midday,south,ecs,astar,101,26.167,14,east_n,10.404759157
+Midday rush,midday,south,ecs,ucs,101,23.292,18,east_n,10.404759157
+Midday rush,midday,south,tsu,astar,101,29.125,17,east_n,17.257121859
+Midday rush,midday,south,tsu,ucs,101,25.625,21,east_n,17.257121859
+Midday rush,midday,south,gordon,astar,101,26.25,15,east_s,14.575333411
+Midday rush,midday,south,gordon,ucs,101,23.291,18,east_s,14.575333411
+Parking closure,midday,west,library,astar,101,34.584,26,east_n,13.961213626
+Parking closure,midday,west,library,ucs,101,30.291,29,east_n,13.961213626
+Parking closure,midday,west,mccarthy,astar,101,41.167,31,east_n,15.745124157
+Parking closure,midday,west,mccarthy,ucs,101,35.459,34,east_n,15.745124157
+Parking closure,midday,west,ecs,astar,101,39.542,30,east_n,10.166555795
+Parking closure,midday,west,ecs,ucs,101,34.25,35,east_n,10.166555795
+Parking closure,midday,west,tsu,astar,101,38.958,29,state,14.986978688
+Parking closure,midday,west,tsu,ucs,101,33.708,33,state,14.986978688
+Parking closure,midday,west,gordon,astar,101,38.333,30,east_s,13.48231995
+Parking closure,midday,west,gordon,ucs,101,33.708,34,east_s,13.48231995
+Parking closure,midday,south,library,astar,101,32.625,22,east_n,12.212666128
+Parking closure,midday,south,library,ucs,101,28.667,27,east_n,12.212666128
+Parking closure,midday,south,mccarthy,astar,101,39.209,27,east_n,13.996576659
+Parking closure,midday,south,mccarthy,ucs,101,33.958,32,east_n,13.996576659
+Parking closure,midday,south,ecs,astar,101,37.666,26,east_n,8.418008297
+Parking closure,midday,south,ecs,ucs,101,32.708,33,east_n,8.418008297
+Parking closure,midday,south,tsu,astar,101,37.0,25,east_n,15.270370999
+Parking closure,midday,south,tsu,ucs,101,32.167,31,east_n,15.270370999
+Parking closure,midday,south,gordon,astar,101,36.542,26,east_s,11.733772452
+Parking closure,midday,south,gordon,ucs,101,32.417,32,east_s,11.733772452
+Road closure,midday,west,library,astar,101,40.541,31,nutwood,15.660660452
+Road closure,midday,west,library,ucs,101,34.542,34,nutwood,15.660660452
+Road closure,midday,west,mccarthy,astar,101,47.208,36,nutwood,16.135481935
+Road closure,midday,west,mccarthy,ucs,101,40.541,40,nutwood,16.135481935
+Road closure,midday,west,ecs,astar,101,47.125,37,east_n,12.198262524
+Road closure,midday,west,ecs,ucs,101,40.625,45,east_n,12.198262524
+Road closure,midday,west,tsu,astar,101,45.041,34,state,14.986978688
+Road closure,midday,west,tsu,ucs,101,39.208,40,state,14.986978688
+Road closure,midday,west,gordon,astar,101,44.541,36,east_s,15.514026679
+Road closure,midday,west,gordon,ucs,101,39.417,42,east_s,15.514026679
+Road closure,midday,south,library,astar,101,42.458,35,nutwood,17.390270574
+Road closure,midday,south,library,ucs,101,35.791,37,nutwood,17.390270574
+Road closure,midday,south,mccarthy,astar,101,49.0,40,nutwood,17.865092056
+Road closure,midday,south,mccarthy,ucs,101,41.709,43,nutwood,17.865092056
+Road closure,midday,south,ecs,astar,101,48.875,41,east_n,13.927872646
+Road closure,midday,south,ecs,ucs,101,41.833,48,east_n,13.927872646
+Road closure,midday,south,tsu,astar,101,46.958,38,state,16.716588809
+Road closure,midday,south,tsu,ucs,101,40.5,43,state,16.716588809
+Road closure,midday,south,gordon,astar,101,46.5,40,east_s,17.243636801
+Road closure,midday,south,gordon,ucs,101,40.75,45,east_s,17.243636801
+Heavy traffic,midday,west,library,astar,101,42.75,32,east_n,13.961213626
+Heavy traffic,midday,west,library,ucs,101,36.291,35,east_n,13.961213626
+Heavy traffic,midday,west,mccarthy,astar,101,49.292,37,east_n,15.745124157
+Heavy traffic,midday,west,mccarthy,ucs,101,42.292,41,east_n,15.745124157
+Heavy traffic,midday,west,ecs,astar,101,49.375,38,east_n,10.166555795
+Heavy traffic,midday,west,ecs,ucs,101,42.292,46,east_n,10.166555795
+Heavy traffic,midday,west,tsu,astar,101,47.25,35,state,14.986978688
+Heavy traffic,midday,west,tsu,ucs,101,41.041,41,state,14.986978688
+Heavy traffic,midday,west,gordon,astar,101,46.625,37,east_s,13.48231995
+Heavy traffic,midday,west,gordon,ucs,101,41.208,43,east_s,13.48231995
+Heavy traffic,midday,south,library,astar,101,42.334,32,east_n,12.212666128
+Heavy traffic,midday,south,library,ucs,101,36.333,37,east_n,12.212666128
+Heavy traffic,midday,south,mccarthy,astar,101,49.0,37,east_n,13.996576659
+Heavy traffic,midday,south,mccarthy,ucs,101,42.292,43,east_n,13.996576659
+Heavy traffic,midday,south,ecs,astar,101,48.834,38,east_n,8.418008297
+Heavy traffic,midday,south,ecs,ucs,101,42.208,48,east_n,8.418008297
+Heavy traffic,midday,south,tsu,astar,101,46.833,35,east_n,15.270370999
+Heavy traffic,midday,south,tsu,ucs,101,40.792,43,east_n,15.270370999
+Heavy traffic,midday,south,gordon,astar,101,46.459,37,east_s,11.733772452
+Heavy traffic,midday,south,gordon,ucs,101,41.292,45,east_s,11.733772452
+Campus event,midday,west,library,astar,101,27.042,20,east_n,13.961213626
+Campus event,midday,west,library,ucs,101,23.875,21,east_n,13.961213626
+Campus event,midday,west,mccarthy,astar,101,33.458,25,east_n,15.745124157
+Campus event,midday,west,mccarthy,ucs,101,28.292,25,east_n,15.745124157
+Campus event,midday,west,ecs,astar,101,30.25,22,east_n,10.166555795
+Campus event,midday,west,ecs,ucs,101,26.458,24,east_n,10.166555795
+Campus event,midday,west,tsu,astar,101,33.375,25,east_n,17.018918497
+Campus event,midday,west,tsu,ucs,101,28.875,27,east_n,17.018918497
+Campus event,midday,west,gordon,astar,101,30.334,23,east_s,13.48231995
+Campus event,midday,west,gordon,ucs,101,26.208,24,east_s,13.48231995
+Campus event,midday,south,library,astar,101,23.0,12,east_n,12.212666128
+Campus event,midday,south,library,ucs,101,21.125,15,east_n,12.212666128
+Campus event,midday,south,mccarthy,astar,101,29.458,17,east_n,13.996576659
+Campus event,midday,south,mccarthy,ucs,101,25.542,19,east_n,13.996576659
+Campus event,midday,south,ecs,astar,101,26.333,14,east_n,8.418008297
+Campus event,midday,south,ecs,ucs,101,23.583,18,east_n,8.418008297
+Campus event,midday,south,tsu,astar,101,29.334,17,east_n,15.270370999
+Campus event,midday,south,tsu,ucs,101,26.042,21,east_n,15.270370999
+Campus event,midday,south,gordon,astar,101,27.416,15,east_s,11.733772452
+Campus event,midday,south,gordon,ucs,101,24.375,18,east_s,11.733772452

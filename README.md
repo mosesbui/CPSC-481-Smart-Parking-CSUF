@@ -6,14 +6,14 @@ Choose your campus entrance and destination building. The app evaluates four gar
 
 ## Run locally
 
-Use Python 3.10 or newer. Unzip the archive and open a terminal in the `csuf-parking` folder.
+Use Python 3.10 or newer. Unzip the archive and open a terminal in the folder containing `app.py`.
 
 ```sh
 pip install -r requirements.txt
 python app.py
 ```
 
-Open [http://127.0.0.1:5000](http://127.0.0.1:5000). You can optionally create a virtual environment first with `python -m venv .venv`. Run `source .venv/bin/activate` on macOS or Linux, or `.venv\Scripts\Activate.ps1` in Windows PowerShell. On macOS, use `python3` if your installation provides that command. The geographic basemap, Leaflet, and Chart.js are bundled. The browser needs no external connection after Python dependencies are installed.
+With Flask running, open [http://127.0.0.1:5000](http://127.0.0.1:5000) in your browser. Flask renders the page from `templates/index.html` and serves the map assets from `static/`. You can optionally create a virtual environment first with `python -m venv .venv`. Run `source .venv/bin/activate` on macOS or Linux, or `.venv\Scripts\Activate.ps1` in Windows PowerShell. On macOS, use `python3` if your installation provides that command. The geographic basemap, Leaflet, and Chart.js are bundled. The browser needs no external connection after Python dependencies are installed.
 
 ## Classroom demo
 
